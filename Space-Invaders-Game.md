@@ -8,4 +8,4 @@ The aliens attempt to destroy the player's cannon by firing at it while they app
 
 For my version of space invaders you'll be a war ship shooting torpedo's at enemy submarines.
 
-To do this I will need to be able to make the player able to move both left and right with the arrow keys and have space bar to shoot torpedo's the player will have a constant Y-position so they are't able to move toward the enemies but the enemies advance towards them there will be three waves  of varying difficulty with an end screen for your death and an end screen for if you win. There will be a running score.
+To do this I will need to be able to make the player able to move both left and right with the arrow keys and have space bar to shoot torpedo's the player will have a constant Y-position so they are't able to move toward the enemies but the enemies advance towards them there will be three waves  of varying difficulty with an end screen for your death and an end screen for if you win. There will be a running score. The enemies will run in an array as will the bullets.
