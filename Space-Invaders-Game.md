@@ -7,3 +7,5 @@ The player defeats an alien and earns points by shooting it with the laser canno
 The aliens attempt to destroy the player's cannon by firing at it while they approach the bottom of the screen. If they reach the bottom, the alien invasion is declared successful and the game ends tragically; otherwise, it ends generally if the player's last cannon is destroyed by the enemy's projectiles.
 
 For my version of space invaders you'll be a war ship shooting torpedo's at enemy submarines.
+
+To do this I will need to be able to make the player able to move both left and right with the arrow keys and have space bar to shoot torpedo's the player will have a constant Y-position so they are't able to move toward the enemies but the enemies advance towards them there will be three waves  of varying difficulty with an end screen for your death and an end screen for if you win. There will be a running score.
